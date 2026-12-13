@@ -1,0 +1,15 @@
+body {
+    --text_color_1: #4D5061
+    --text_color_2: #30323D
+    --text_color_3: d2d0d1
+}
+
+h1 {
+    font-size: 24px
+    color: var(--text_color_1);
+}
+
+h2 {
+    font-size: 18px
+    color: var(--text_color_2);
+}
