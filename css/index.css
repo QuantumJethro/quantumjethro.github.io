@@ -13,3 +13,7 @@ h2 {
     font-size: 18px
     color: var(--text_color_2);
 }
+
+body {
+    background-color: #300000;
+}
